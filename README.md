@@ -1,16 +1,21 @@
-## Hi there 👋
+# Tetiana Praetorius
 
-<!--
-**tetorius/tetorius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product Designer exploring AI-powered product development.
 
-Here are some ideas to get you started:
+## Working with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Figma • Cursor • Claude • GitHub
+
+## Currently building
+
+🚀 Longevity Platform
+Designing and building a marketing website with AI-assisted development.
+🚧 Coming soon
+
+## Portfolio
+
+🌐 [tetianapraetorius.com](https://tetianapraetorius.com)
+
+## Connect with me
+
+💼 [LinkedIn](https://www.linkedin.com/in/tetiana-praetorius-045369100/?locale=en)
